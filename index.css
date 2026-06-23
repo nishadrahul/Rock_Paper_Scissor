@@ -1,0 +1,99 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  
+}
+
+#container{
+  height: 500px;
+  width: 500px;
+  background-color: aqua;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+button{
+  height: 50px;
+  width: 100px;
+  border: none;
+  border-radius: 8px;
+  background-color: aliceblue;
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+  /* margin-top: 5em; */
+}
+
+
+.img1{
+  height: 300px;
+  width: 200px;
+  margin-bottom: 5em;
+
+}
+
+.img2{
+  height: 300px;
+  width: 200px;
+  margin-bottom: 5em;
+
+}
+
+#player1, #player2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.press{
+  background-color: green;
+  color: white;
+  width: 7em;
+  cursor: pointer;
+}
+
+ .element{
+  width: 3em;
+  height: 2em;
+  
+  margin-top: 30px;
+}
+#element1 , #element2{
+  width: 4em;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+#result{
+  margin-top: 3em;
+  width: 10em;
+  
+  font-weight: bold;
+  font-size: 2em;
+  color: green;
+}
+
+
+p{
+  font-size: 2em;
+  font-weight: bold;
+  color: brown;
+}
+
+#repeat,#submit{
+  margin-top: 2em;
+  width: 7em;
+  padding: 5px;
+  cursor: pointer;
+}
+
